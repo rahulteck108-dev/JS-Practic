@@ -1,0 +1,2 @@
+# JS-Practic
+practic javaScript
